@@ -1,1 +1,1 @@
-* Builds with github action runner macos-14 only produce arm64 binaries (see [reddit.com/r/github](https://www.reddit.com/r/github/comments/1cjiat4/is_github_actions_macoslatest_now_only_armbased/))
+* Builds with github action runner macos-14 only produce arm64 binaries (see [reddit.com/r/github](https://www.reddit.com/r/github/comments/1cjiat4/is_github_actions_macoslatest_now_only_armbased/) and [actions/runner-images issue #9741](https://github.com/actions/runner-images/issues/9741#issuecomment-2075259811))
