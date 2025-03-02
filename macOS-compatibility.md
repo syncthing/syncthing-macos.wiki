@@ -1,0 +1,1 @@
+* Builds with macos-15 don't run on macos-12
