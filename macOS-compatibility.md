@@ -1,1 +1,1 @@
-* Builds with macos-15 don't run on macos-12
+* Builds with github action runner macos-14 only produce arm64 binaries (see [reddit.com/r/github](https://www.reddit.com/r/github/comments/1cjiat4/is_github_actions_macoslatest_now_only_armbased/))
